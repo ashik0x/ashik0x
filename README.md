@@ -59,5 +59,6 @@ Hi, I'm Muhammed Ashik — a certified SOC Analyst and cybersecurity enthusiast 
 | *[SSH Log Analysis Using Splunk ](https://github.com/ashik0x/splunk-ssh-log-analysis/blob/main/README.md)*    | A hands-on cybersecurity project demonstrating SSH log monitoring, brute-force detection, and suspicious login analysis using Splunk SIEM and SPL queries.|
 | *[Enterprise Network Design & Implementation]( https://github.com/ashik0x/ccna-enterprise-network-project)*    | This project builds a real-world enterprise network in Cisco Packet Tracer using a core–access hierarchical design with VLANs, routing, security, and a DMZ. |
 | *[Splunk Deployment & Configuration](https://github.com/ashik0x/Splunk-Siem-lab)*    | Step-by-step implementation of a Splunk SIEM lab including installation, configuration, log forwarding, and security event monitoring. | 
+| [Web Recon Framework](https://github.com/ashik0x/Web-Recon-Framework) | Python-based automated Web Application reconnaissance framework. |
 
 ---
